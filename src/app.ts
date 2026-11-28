@@ -118,8 +118,10 @@ export class App {
   private lastPhase: AppState['phase'] = 'home';
   private thumbKey = '';
   private currentItem: QueueItem | null = null;
+  private opts: AppOptions;
 
-  constructor(private opts: AppOptions) {
+  constructor(opts: AppOptions) {
+    this.opts = opts;
     const url = opts.url ?? '';
     const kindIndex = Math.max(0, KINDS.indexOf(opts.initialKind ?? 'video'));
     this.preferredKind = kindIndex;

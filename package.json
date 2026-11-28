@@ -7,11 +7,14 @@
     "ytui": "src/index.ts"
   },
   "engines": {
-    "bun": ">=1.1"
+    "bun": ">=1.1",
+    "node": ">=22.18"
   },
   "scripts": {
     "start": "bun src/index.ts",
-    "typecheck": "tsc --noEmit"
+    "start:node": "node src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "bun build --compile src/index.ts --outfile dist/ytui"
   },
   "keywords": [
     "yt-dlp",

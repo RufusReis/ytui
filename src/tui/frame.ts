@@ -4,8 +4,11 @@
  */
 export class FrameWriter {
   private prev: string[] | null = null;
+  private output: NodeJS.WriteStream;
 
-  constructor(private output: NodeJS.WriteStream = process.stdout) {}
+  constructor(output: NodeJS.WriteStream = process.stdout) {
+    this.output = output;
+  }
 
   reset(): void {
     this.prev = null;

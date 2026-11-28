@@ -68,10 +68,16 @@ export class Terminal {
   private resizeHandlers: Array<() => void> = [];
   private entered = false;
 
+  private input: NodeJS.ReadStream;
+  private output: NodeJS.WriteStream;
+
   constructor(
-    private input: NodeJS.ReadStream = process.stdin,
-    private output: NodeJS.WriteStream = process.stdout,
-  ) {}
+    input: NodeJS.ReadStream = process.stdin,
+    output: NodeJS.WriteStream = process.stdout,
+  ) {
+    this.input = input;
+    this.output = output;
+  }
 
   get cols(): number {
     return Math.max(20, this.output.columns ?? 80);
