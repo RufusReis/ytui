@@ -11,3 +11,6 @@ dist/
 *.mp3
 *.m4a
 *.opus
+
+# Zwischendateien von bun build --compile
+*.bun-build

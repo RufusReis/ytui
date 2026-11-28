@@ -173,7 +173,8 @@ node --experimental-strip-types src/index.ts   # Node 22.6 – 22.17
 Statt `ytui` schreibst du dann `node src/index.ts` (oder `bun start`, wenn Bun da ist). Ein Alias macht es kürzer:
 
 ```bash
-echo 'alias ytui="node '"$PWD"'/src/index.ts"' >> ~/.zshrc
+# Pfad anpassen, dann an die ~/.zshrc (oder ~/.bashrc) anhängen:
+alias ytui='node /pfad/zu/ytui/src/index.ts'
 ```
 
 ## Benutzung
