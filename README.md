@@ -117,14 +117,14 @@ bun --version
 **Variante A — global aus dem Repo** (Repo-URL anpassen):
 
 ```bash
-bun add -g github:BENUTZERNAME/ytui
+bun add -g github:RufusReis/ytui
 ytui
 ```
 
 **Variante B — aus dem Quellcode** (gut zum Mitentwickeln):
 
 ```bash
-git clone https://github.com/BENUTZERNAME/ytui.git
+git clone https://github.com/RufusReis/ytui.git
 cd ytui
 bun install
 bun add -g .        # danach überall verfügbar: ytui
@@ -140,7 +140,7 @@ bun src/index.ts "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
 **Variante C — eine einzelne Programmdatei** (kein Bun beim Start nötig):
 
 ```bash
-git clone https://github.com/BENUTZERNAME/ytui.git
+git clone https://github.com/RufusReis/ytui.git
 cd ytui
 bun install
 bun run build       # erzeugt dist/ytui (nur für dein Betriebssystem)
@@ -164,7 +164,7 @@ ytui
 ytui benutzt keine Bun-spezifischen APIs; ab **Node.js 22.18** läuft es direkt, ältere 22er-Versionen brauchen ein Flag:
 
 ```bash
-git clone https://github.com/BENUTZERNAME/ytui.git
+git clone https://github.com/RufusReis/ytui.git
 cd ytui
 node src/index.ts            # Node ≥ 22.18
 node --experimental-strip-types src/index.ts   # Node 22.6 – 22.17
