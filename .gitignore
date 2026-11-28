@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+.freebuff/
+
+# Ausgaben und Testdateien
+dist/
+*.log
+*.mp4
+*.mkv
+*.webm
+*.mp3
+*.m4a
+*.opus
