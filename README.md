@@ -45,7 +45,7 @@ yt-dlp ist Pflicht, ffmpeg sehr empfohlen (ohne ffmpeg nur fertige Einzeldateien
 **Global aus dem Repo** (Repo-URL anpassen):
 
 ```bash
-bun install -g github:BENUTZERNAME/ytui
+bun add -g github:BENUTZERNAME/ytui
 ytui
 ```
 
@@ -58,10 +58,10 @@ bun install
 bun start            # oder: bun src/index.ts
 ```
 
-Wer `ytui` direkt im Terminal haben will, verlinkt das Skript:
+Wer `ytui` direkt im Terminal haben will, installiert den geklonten Ordner global:
 
 ```bash
-bun link             # danach überall: ytui
+bun add -g .         # danach überall: ytui
 ```
 
 **Ohne Installation** aus dem geklonten Ordner:
